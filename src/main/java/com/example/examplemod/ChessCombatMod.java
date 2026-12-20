@@ -139,8 +139,8 @@ public class ChessCombatMod {
     }
 
     private enum Grade {
-        BLUNDER("§c§l[ ?? Зевок — 0 урона ]", 0.0F, SoundEvents.NOTE_BLOCK_BASS.value(), 0.5F, 0.79F, 0.20F, 0.19F),
-        MISTAKE("§6§l[ ? Ошибка — 1 урон ]", 1.0F, SoundEvents.NOTE_BLOCK_BASS.value(), 0.75F, 0.90F, 0.56F, 0.16F),
+        BLUNDER("§c§l[ ?? Зевок — 0 урона ]", 0.0F, SoundEvents.NOTE_BLOCK_BASS.get(), 0.5F, 0.79F, 0.20F, 0.19F),
+        MISTAKE("§6§l[ ? Ошибка — 1 урон ]", 1.0F, SoundEvents.NOTE_BLOCK_BASS.get(), 0.75F, 0.90F, 0.56F, 0.16F),
         INACCURACY("§e§l[ ?! Неточность — 2.5 урона ]", 2.5F, SoundEvents.VILLAGER_NO, 1.1F, 0.94F, 0.76F, 0.36F),
         BOOK("§7§l[ 📖 Книжный ход — 5 урона ]", 5.0F, SoundEvents.WOODEN_BUTTON_CLICK_ON, 1.2F, 0.66F, 0.53F, 0.40F),
         GOOD("§a[ ✓ Хороший ход — 6 урона ]", 6.0F, SoundEvents.WOODEN_BUTTON_CLICK_ON, 1.5F, 0.58F, 0.73F, 0.29F),
